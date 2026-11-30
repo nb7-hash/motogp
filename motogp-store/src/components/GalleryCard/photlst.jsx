@@ -1,6 +1,7 @@
 export const photoCategories = [
   {  id: "All photos", text: "Every moment from the MotoGP season." },
   {  id: "Winning Moments", text: "The celebrations and victories worth reliving." },
+  {id: "Bikes", text: "MotoGP bikes from the leading manufacturers."}
 ];
 
 const photolst = [
@@ -160,6 +161,41 @@ const photolst = [
     tagName: "Race-Day Celebration",
     teamName: "MotoGP",
     name: "Winning Moments"
+  },
+  {
+    id: 23,
+    image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1796048733/marc93_spb2nx.jpg",
+    tagName: "Ducati",
+    teamName: "Ducati Lenovo Team",
+    name: "Bikes"
+  },
+  {
+    id: 24,
+    image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1796048733/ktm1_glgm9z.jpg",
+    tagName: "KTM",
+    teamName: "KTM",
+    name: "Bikes"
+  },
+  {
+    id: 25,
+    image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1796048733/yamaha1_ptxhq9.jpg",
+    tagName: "Yamaha",
+    teamName: "Yamaha",
+    name: "Bikes"
+  },
+  {
+    id: 26,
+    image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1796048733/honda1_hadbfb.jpg",
+    tagName: "Honda",
+    teamName: "Honda",
+    name: "Bikes"
+  },
+  {
+    id: 27,
+    image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1796048733/aprila1_sfoxea.jpg",
+    tagName: "Aprilia",
+    teamName: "Aprilia",
+    name: "Bikes"
   },
 ];
 
