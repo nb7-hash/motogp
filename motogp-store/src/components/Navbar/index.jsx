@@ -1,4 +1,5 @@
 import { Component } from "react";
+import { useState } from "react";
 import "./index.css";
 
 
@@ -24,26 +25,26 @@ const lst = [
     links: "About",
   },
 ];
-class Navbar extends Component {
-  state = {
-    isMenuOpen: false,
-    isIcon:false,searchs:""
-  };
+const  Navbar=(props) => {
+  const {onsearch}=props
+  const [isMenuOpen,setMenu]=useState(false);
+  const [isIcon,setIcon]=useState(false)
+ 
+ 
 
-  toggleMenu = () => {
-    this.setState((state) => ({ isMenuOpen: !state.isMenuOpen }));
+  const toggleMenu = () => {
+   setMenu(prev=>!prev)
   };
-  togglebtn=()=>{
-    this.setState(prev=>({isIcon:!prev.isIcon}))
+  const togglebtn=()=>{
+    setIcon(prev=>!prev)
   }
 
-  search=(event)=>{
-       const {onsearch}=this.props 
+  const search=(event)=>{
        onsearch(event.target.value)
   }
 
-  render() {
-    const { isMenuOpen ,isIcon} = this.state;
+  
+  
 
     return (
      
@@ -60,7 +61,7 @@ class Navbar extends Component {
             </div>
 
             <div className={`action-buttons${isMenuOpen ? " open" : ""}`}>
-              <button type="button" onClick={this.togglebtn}>{isIcon?(<i class="fa-solid fa-moon"></i>):(<i class="fa-solid fa-lightbulb"></i>)}</button>
+              <button type="button" onClick={togglebtn}>{isIcon?(<i class="fa-solid fa-moon"></i>):(<i class="fa-solid fa-lightbulb"></i>)}</button>
               <button type="button"><i class="fa-solid fa-cart-shopping"></i></button>
             </div>
 
@@ -69,7 +70,7 @@ class Navbar extends Component {
               className="hamburger-button"
               aria-label="Toggle navigation"
               aria-expanded={isMenuOpen}
-              onClick={this.toggleMenu}
+              onClick={toggleMenu}
             >
               <span></span>
               <span></span>
@@ -85,7 +86,7 @@ class Navbar extends Component {
 
           <div className={`input-container${isMenuOpen ? " open" : ""}`}>
             <div>
-              <input type="search" placeholder="Search" onChange={this.search}/>
+              <input type="search" placeholder="Search" onChange={search}/>
             </div>
           
           </div>
@@ -94,6 +95,6 @@ class Navbar extends Component {
       
     );
   }
-}
+
 
 export default Navbar;
