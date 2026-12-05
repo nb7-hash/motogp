@@ -1,19 +1,23 @@
-import { Component } from "react";
+import { useState } from "react";
 import photolst, { photoCategories } from "./photlst";
 import "./index.css";
 
-class Gallery extends Component {
-  state={activeBtn:photoCategories[0].id}
-  clicks = (id) => {
-   this.setState({activeBtn:id,tab:false})
+const  Gallery =()=> {
+  
+
+  const[activeBtn,setActivebtn]=useState(photoCategories[0].id)
+
+  const clicks = (id) => {
+     setActivebtn(id)
   };
-  getLst=()=>{
-    const {activeBtn}=this.state 
-    const filterLst=photolst.filter(each=>each.name===activeBtn)
-    return filterLst  }
-  render() {
-    const {activeBtn}=this.state
-    const selectedLst=this.getLst()
+
+  const getLst=()=>{
+   const filterlst=photolst.filter(each=>each.name===activeBtn)
+   return filterlst
+  }
+ console.log(activeBtn)
+
+  
     return (
       <div className="gallery-container">
         <div className="photo-txt">
@@ -24,14 +28,14 @@ class Gallery extends Component {
           {photoCategories.map((each) => (
             <li key={each.id}>
             
-              <button  type="button" className={each.id===activeBtn?"active-btn":"photo-btn"} onClick={()=>this.clicks(each.id)}>
+              <button  type="button" className={each.id===activeBtn?"active-btn":"photo-btn"} onClick={()=>clicks(each.id)}>
                 {each.id}
               </button>
           </li>
           ))}
         </ul>
-        <div className="photo-grid">
-          {selectedLst.map((each) => (
+       <div className="photo-grid">
+          {getLst().map((each) => (
             <div
               className="phot-card"
               key={each.id}
@@ -53,6 +57,6 @@ class Gallery extends Component {
       </div>
     );
   }
-}
+
 
 export default Gallery;
