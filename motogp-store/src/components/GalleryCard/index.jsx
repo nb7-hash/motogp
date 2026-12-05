@@ -15,7 +15,6 @@ const  Gallery =()=> {
    const filterlst=photolst.filter(each=>each.name===activeBtn)
    return filterlst
   }
- console.log(activeBtn)
 
   
     return (

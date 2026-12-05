@@ -17,7 +17,7 @@ const Cards = (props) => {
       </h1>
       <div className="cards-container">
       { searchLst.map(each=>(
-        <div className="card" style={{borderColor:each.teamColor}}>
+        <div className="card" key={each.id} style={{borderColor:each.teamColor}}>
           <div className="content-container">
             <div className="no">
         
