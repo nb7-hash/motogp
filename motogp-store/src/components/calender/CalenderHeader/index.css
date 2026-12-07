@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=BBH+Bogle&family=Black+Ops+One&family=Sekuya&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=BBH+Bogle&family=Black+Ops+One&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Sekuya&display=swap');
 .calender-header{
-    width: 95%;
+    width: 98%;
     border-radius: 10px;
     border: 1px solid white;
     height: 100px;
@@ -9,6 +9,9 @@
     margin-top: 10px;
     padding: 10px;
     color: white;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 5px;
 }
 .race-span{
     color: red;
@@ -25,4 +28,16 @@ p{
   font-style: normal;
   font-size: 15px;
  
+}
+.calender-img{
+  height: 80px;
+  border-radius: 10px;
+}
+ .calender-image-container{
+       display: none;
+}
+@media (min-width:576px) {
+  .calender-image-container{
+       display: flex;
+}
 }

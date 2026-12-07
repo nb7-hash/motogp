@@ -4,6 +4,8 @@
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
+    background-image:linear-gradient(to bottom,black,rgb(230, 11, 11),black);
+
  
 }
 
