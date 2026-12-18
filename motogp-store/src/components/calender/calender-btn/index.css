@@ -21,6 +21,13 @@
   color: white;
   width: 130px;
 }
+.race-btnactive{
+border: 0px;
+  background-color: rgb(202, 12, 12);
+  border-radius: 20px;
+  height: 39px;
+  color: white;
+  width: 130px;}
 .race-btn:hover{
   background-color: red;
 }

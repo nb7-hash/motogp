@@ -1,5 +1,5 @@
 .track-container{
-     width: 98%;
+     width: 90%;
     border-radius: 10px;
     border: 1px solid white;
     background-color:rgb(14, 14, 14);
@@ -9,4 +9,9 @@
   
 
     margin-left: 5px;
+}
+@media (min-width:767px){
+    .track-container{
+        width: 80%;
+    }
 }

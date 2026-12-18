@@ -1,0 +1,59 @@
+.Calender-cards-container{
+    height: 250px;
+    margin-top: 10px;
+      width: 100%;
+    border-radius: 10px;
+    border: 1px solid white;
+    background-color:rgb(14, 14, 14);
+    margin-top: 10px;
+    padding: 10px;
+    color: white;
+}
+.Calender-cards{
+    height: 210px;
+    margin-top: 10px;
+      width: 100%;
+    border-radius: 10px;
+    border: 1px solid white;
+    background-color:rgb(14, 14, 14);
+    margin-top: 10px;
+    padding: 10px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+.card-tag{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.card-content-details{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.upcomingrace{
+    background-color: red;
+    width: 60%;
+    border-radius: 10px;
+    padding: 3px;
+    height: 27px;
+   
+    
+}
+.upcomtag{
+    margin-left: 10px;
+}
+.upcomflag{
+    height: 20px;
+}
+.upcomstate{
+    margin-top: 10px;
+}
+.cicuit-track{
+    height: 120px;
+    width: 150px;
+    background-color: white;
+    margin-top: 10px;
+    border-radius: 10px;
+}

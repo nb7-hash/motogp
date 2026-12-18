@@ -1,5 +1,6 @@
-import { Component } from "react";
 import { useState } from "react";
+import { Link } from "react-router-dom";
+
 import "./index.css";
 
 
@@ -7,22 +8,28 @@ const lst = [
   {
     id: 1,
     links: "Home",
+    path:"/"
   },
   {
     id: 2,
     links: "Riders",
+        path:"/Riders"
+
   },
   {
     id: 3,
     links: "Store",
+    path:"/Store"
   },
   {
     id: 4,
     links: "Races",
+    path:"/Races"
   },
   {
     id: 5,
     links: "About",
+    path:"/About"
   },
 ];
 const  Navbar=(props) => {
@@ -80,7 +87,7 @@ const  Navbar=(props) => {
 
           <ul className={`list-container${isMenuOpen ? " open" : ""}`}>
             {lst.map((each) => (
-              <li key={each.id}>{each.links}</li>
+              <li key={each.id}><Link to={each.path}>{each.links}</Link></li>
             ))}
           </ul>
 

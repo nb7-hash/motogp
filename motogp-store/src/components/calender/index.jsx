@@ -2,6 +2,8 @@ import Headers from "./CalenderHeader/Headers";
 import CalButton from "./calender-btn";
 import CardHeader from "./Card-header";
 import "./index.css";
+import Calcoursole from "./Upcoming Races";
+import { useState } from "react";
 
 const btnLst = [
   {
@@ -19,11 +21,18 @@ const btnLst = [
 ];
 
 const Calender = () => {
+  const [activeCategory, setActiveCategory] = useState("upcoming");
+
   return (
     <div className="calender-container">
       <Headers />
-      <CalButton btnLst={btnLst}/>
+      <CalButton
+        btnLst={btnLst}
+        activeCategory={activeCategory}
+        onCategoryChange={setActiveCategory}
+      />
       <CardHeader/>
+      <Calcoursole category={activeCategory} />
     </div>
   );
 };
