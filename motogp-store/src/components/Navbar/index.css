@@ -243,3 +243,8 @@
     padding: 0.6rem 0.75rem;
   }
 }
+
+a{
+  text-decoration: none;
+  color:white;
+}

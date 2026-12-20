@@ -1,11 +1,10 @@
 import { useState } from "react";
-// import {Route,Switch} from "react-router-dom"
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Cards from "./components/Cards";
 import Cart from "./components/Cart";
-import Gallery from "./components/GalleryCard"
-import Calender from "./components/calender/index"
+import Gallery from "./components/GalleryCard";
+import Calender from "./components/calender/index";
 
 import "./App.css";
 
@@ -13,22 +12,29 @@ const App = () => {
   const [searchInput, setSearchInput] = useState("");
 
   const onsearch = (value) => {
+    setSearchInput(value);
+  };
 
-    setSearchInput(value)
-};
-
-  if (window.location.pathname.replace(/\/+$/, "") === "/calendar") {
-    return <Calender />;
-  }
+  // if (window.location.pathname.replace(/\/+$/, "") === "/calendar") {
+  //   return <Calender />;
+  // }
 
   return (
     <>
       <Navbar onsearch={onsearch} />
       <Hero />
-      <Cards searchname={searchInput}/>
-      <Cart />
-      <Gallery />
-      <Calender/>
+      <section id="Cards">
+        <Cards searchname={searchInput} />
+      </section>
+      <section id="Cart">
+        <Cart />
+      </section>
+      <section id="Gallery">
+        <Gallery />
+      </section>
+      <section id="Calender">
+        <Calender />
+      </section>
     </>
   );
 };
