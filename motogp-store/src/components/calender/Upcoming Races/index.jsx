@@ -115,8 +115,40 @@ const Calcoursole = ({ category = "all" }) => {
   const visibleRaces = raceCalendar.filter(
     (race) => category === "all" || race.category === category,
   );
+  const jsxEle=(visibleRaces)=>{
 
-  return (
+  }
+  return (<>
+    <section className="Calender-cards-container1">
+          {visibleRaces.map((race) => (
+          <div className="Calender-cards1" key={race.round}>
+            <div className="card-tag">
+              <span className="upcomingrace">
+                <p className="upcomtag">Round {race.round}</p>
+              </span>
+              <img
+                src={race.flag}
+                className="upcomflag"
+                alt={`${race.country} flag`}
+              />
+            </div>
+            <div className="card-content-details">
+              <div>
+                <h3 className="upcomstate">{race.country}</h3>
+                <p>
+                  <span>Date: </span>{race.date}
+                </p>
+                <p>
+                  <span>Circuit: </span>{race.circuit}
+                </p>
+              </div>
+              <div>
+                <img src={race.motogpCircuit} alt={`${race.circuit} track`}  className="cicuit-track"/>
+              </div>
+            </div>
+          </div>
+        ))}
+    </section>
     <div className="Calender-cards-container">
       <Carousel autoplay>
         {visibleRaces.map((race) => (
@@ -148,7 +180,10 @@ const Calcoursole = ({ category = "all" }) => {
           </div>
         ))}
       </Carousel>
+   
     </div>
+
+    </>
   );
 };
 

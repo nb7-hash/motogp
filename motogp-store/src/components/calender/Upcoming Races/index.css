@@ -4,10 +4,18 @@
       width: 100%;
     border-radius: 10px;
     border: 1px solid white;
-    background-color:rgb(14, 14, 14);
+    background-color:rgb(203, 24, 24);
     margin-top: 10px;
     padding: 10px;
     color: white;
+}
+@media (min-width:767px){
+    .Calender-cards-container{
+        display: none;
+    }
+}
+.Calender-cards-container1{
+    display: none;
 }
 .Calender-cards{
     height: 210px;
@@ -21,6 +29,35 @@
     color: white;
     display: flex;
     flex-direction: column;
+}
+@media (min-width:767px){
+    .Calender-cards-container1{
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 10px;;
+    margin-top: 10px;
+      width: 100%;
+    border-radius: 10px;
+    border: 1px solid white;
+    background-color:rgb(203, 24, 24);
+    margin-top: 10px;
+    padding: 10px;
+    color: white;
+}
+.Calender-cards1{
+   
+    margin-top: 10px;
+     height: 250px;
+    border-radius: 10px;
+    border: 1px solid white;
+    background-color:rgb(14, 14, 14);
+    margin-top: 10px;
+    padding: 20px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
 }
 .card-tag{
     display: flex;
@@ -56,4 +93,12 @@
     background-color: white;
     margin-top: 10px;
     border-radius: 10px;
+}
+.Mobile-caroule{
+    display: flex;
+}
+@media (min-width:767px){
+    .Mobile-caroule{
+        display: none;
+    }
 }
