@@ -1,7 +1,7 @@
 export const photoCategories = [
-  {  id: "All photos", text: "Every moment from the MotoGP season." },
+  {  id: "All photos", text: "Every moment from the MotoHub season." },
   {  id: "Winning Moments", text: "The celebrations and victories worth reliving." },
-  {id: "Bikes", text: "MotoGP bikes from the leading manufacturers."}
+  {id: "Bikes", text: "MotoHub bikes from the leading manufacturers."}
 ];
 
 const photolst = [
@@ -89,77 +89,77 @@ const photolst = [
     id: 12,
     image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1795800121/fabio-quartararo-yamaha-factor_qpmkai.webp",
     tagName: "Fabio Quartararo",
-    teamName: "Monster Energy Yamaha MotoGP",
+    teamName: "Monster Energy Yamaha MotoHub",
     name: "All photos"
   },
   {
     id: 13,
     image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1795800121/start-action_s7b6tt.webp",
     tagName: "Race Start",
-    teamName: "MotoGP",
+    teamName: "MotoHub",
     name: "All photos"
   },
   {
     id: 14,
     image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1795939004/Red_Bull_Indianapolis_Grand_Prix_hxkfkb.jpg",
     tagName: "Indianapolis Grand Prix",
-    teamName: "MotoGP",
+    teamName: "MotoHub",
     name: "Winning Moments"
   },
   {
     id: 15,
     image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1795939004/MotoGP_Of_Thailand_-_Race_mv6sde.jpg",
     tagName: "Thailand GP Finish",
-    teamName: "MotoGP Thailand",
+    teamName: "MotoHub Thailand",
     name: "Winning Moments"
   },
   {
     id: 16,
     image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1795939004/MotoGP_Of_Qatar_-_Race_mycpe2.jpg",
     tagName: "Qatar GP Finish",
-    teamName: "MotoGP Qatar",
+    teamName: "MotoHub Qatar",
     name: "Winning Moments"
   },
   {
     id: 17,
     image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1795939004/MOTO-PRIX-HUN-MOTOGP-PODIUM_yymzw1.jpg",
     tagName: "Hungarian GP Podium",
-    teamName: "MotoGP Hungary",
+    teamName: "MotoHub Hungary",
     name: "Winning Moments"
   },
   {
     id: 18,
     image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1795939004/MOTO-PRIX-MAS_wphjev.jpg",
     tagName: "Malaysian Grand Prix",
-    teamName: "MotoGP Malaysia",
+    teamName: "MotoHub Malaysia",
     name: "Winning Moments"
   },
   {
     id: 19,
     image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1795939003/MotoGP_Of_USA_-_Race_ikrvyc.jpg",
     tagName: "US GP Finish",
-    teamName: "MotoGP USA",
+    teamName: "MotoHub USA",
     name: "Winning Moments"
   },
   {
     id: 20,
     image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1795939003/MOTO-PRIX-NED-MOTOGP_zzs2wr.jpg",
     tagName: "Dutch GP Celebration",
-    teamName: "MotoGP Netherlands",
+    teamName: "MotoHub Netherlands",
     name: "Winning Moments"
   },
   {
     id: 21,
     image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1795939003/MotoGP_Of_Thailand_-_Race1_rjwtcp.jpg",
     tagName: "Thailand GP Victory",
-    teamName: "MotoGP Thailand",
+    teamName: "MotoHub Thailand",
     name: "Winning Moments"
   },
   {
     id: 22,
     image: "https://res.cloudinary.com/dkvjzljuz/image/upload/v1795883282/gettyimages-2168711176-612x612_mszwdk.jpg",
     tagName: "Race-Day Celebration",
-    teamName: "MotoGP",
+    teamName: "MotoHub",
     name: "Winning Moments"
   },
   {
@@ -200,4 +200,3 @@ const photolst = [
 ];
 
 export default photolst;
-

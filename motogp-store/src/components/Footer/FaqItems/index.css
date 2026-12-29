@@ -1,0 +1,20 @@
+.foot-opt {
+  display: flex;
+  justify-content: space-between;
+}
+
+hr {
+  color: white;
+}
+.lsts-items {
+  list-style: none;
+  color: white;
+}
+.dropdown-btn {
+  background-color: transparent;
+  color: white;
+  border: 0px;
+}
+.lsts-title{
+    color: white;
+}

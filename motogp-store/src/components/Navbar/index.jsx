@@ -61,7 +61,7 @@ const Navbar = (props) => {
             <img
               src="https://res.cloudinary.com/dkvjzljuz/image/upload/v1794378019/m_odedga.jpg"
               className="logo-size"
-              alt="MotoGP"
+              alt="MotoHub"
             />
           </div>
         </div>

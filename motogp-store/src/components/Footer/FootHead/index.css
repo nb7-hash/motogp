@@ -1,0 +1,37 @@
+.foot1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+    width: 100%;
+}
+.motofoot-img{
+    height: 100px;
+    width: 100%;
+    border-radius: 10px;
+}
+.tagllst{
+
+    color: white;
+    display: flex;
+    
+}
+.tagllst li{
+  margin: 15px;
+    text-align: center;
+}
+.tagPara{
+    color: white;
+    text-align: center;
+    font-size: 17px;
+}
+.social-icon{
+    color: rgb(240, 236, 236);
+    font-size: 40px;margin: 17px;
+}
+.socialLogo{
+    display: flex;
+    text-align: center;
+    list-style: none;
+}
