@@ -1,6 +1,6 @@
 import { Component } from "react";
 import { Link } from "react-router-dom";
-import "./index.css";
+import "./Hero.css";
 
 const bgUrl = [
   {
@@ -40,9 +40,8 @@ class Hero extends Component {
 
   render() {
     const { activeId } = this.state;
-    const { name, para, img, btnText } = bgUrl[activeId];
+    const { name, para, img } = bgUrl[activeId];
     return (
-      <Link to="/">
         <div className="navbar-shell">
           <div className="card1">
             <div
@@ -55,14 +54,11 @@ class Hero extends Component {
               <div className="div">
                 <h1 className="hero-title">{name}</h1>
                 <p className="hero-para">{para}</p>
-                <button type="button" className="hero-btn">
-                  {btnText}
-                </button>
+                
               </div>
             </div>
           </div>
         </div>
-        </Link>
     );
   }
 }

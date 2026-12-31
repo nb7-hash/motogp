@@ -1,6 +1,6 @@
 import { useState } from "react";
 import photolst, { photoCategories } from "./photlst";
-import "./index.css";
+import "./GalleryCard.css";
 
 const  Gallery =()=> {
   

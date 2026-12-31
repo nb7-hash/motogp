@@ -29,9 +29,6 @@
      max-height: 1500px;
 }
 }
-h1{
-   font-family: 'Inter', sans-serif;
-}
 .navbar-shell {
   width: 100%;
   min-height: 30vh;
@@ -44,9 +41,6 @@ h1{
   align-items: flex-start;
 }
 
-h1{
-  color: white;
-}
 .carsoule-btn{
   background-color: transparent;
   border: 0px;

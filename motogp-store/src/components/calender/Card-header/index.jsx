@@ -1,5 +1,5 @@
 import Cardhead from "./Cardhead";
-import "./index.css"
+import "./CardHeader.css"
 const CardHeader=()=>{
     return(
         <div className="track-container">

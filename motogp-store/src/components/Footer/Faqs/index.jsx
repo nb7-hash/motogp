@@ -1,6 +1,6 @@
 import FaqItems from "../FaqItems"
 import { useState } from "react";
-import "./index.css"
+import "./Faqs.css"
 const footerLinks = [
   {
     id: 1,

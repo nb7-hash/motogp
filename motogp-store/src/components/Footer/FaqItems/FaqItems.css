@@ -1,0 +1,49 @@
+.foot-opt {
+  display: flex;
+  justify-content: space-between;
+}
+
+.faq-divider {
+  color: white;
+}
+.lsts-items {
+  list-style: none;
+  color: white;
+}
+.dropdown-btn {
+  background-color: transparent;
+  color: white;
+  border: 0px;
+}
+.lsts-title{
+    color: white;
+}
+.lap-approach{
+  display: none;
+}
+.slash{
+color: red;
+margin: 5px;
+
+}
+ @media (min-width: 992px){
+.lap-approach{
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+  
+}.foot-opt{
+  display: none;
+}
+.faq-divider {
+  display: none;
+}
+.lsts-items {
+  margin-bottom:10px ;
+}
+.slash{
+color: red;
+margin: 5px;
+
+}
+} 

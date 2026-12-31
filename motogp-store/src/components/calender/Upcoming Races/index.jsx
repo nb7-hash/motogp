@@ -1,5 +1,5 @@
 import { Carousel } from "antd";
-import "./index.css";
+import "./UpcomingRaces.css";
 const raceCalendar = [
   {
     round: 1,

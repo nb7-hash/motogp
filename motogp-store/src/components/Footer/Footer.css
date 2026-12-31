@@ -1,0 +1,34 @@
+
+.Foot-container{
+    min-height: 100dvh;
+    background-image: linear-gradient(to bottom,rgb(13, 0, 0),rgb(210, 11, 11));
+    
+   
+   
+}
+.boxes{
+    
+    display: flex;
+    flex-direction: column;
+   height: 670px;
+    align-items: center;
+    padding:10px;
+}
+@media (min-width: 992px){
+    .boxes{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+@media (min-width: 992px) {
+    .boxes > :first-child {
+        flex: 0 0 55%;
+        width: auto;
+    }
+    .boxes > :last-child {
+        flex: 1;
+        min-width: 0;
+    }
+}

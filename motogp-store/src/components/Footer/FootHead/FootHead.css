@@ -1,0 +1,72 @@
+.foot1 {
+  display: flex;
+  flex-direction: column;
+ text-align: center;
+  width: 100%;
+}
+
+@media (min-width: 992px) {
+  .foot1 {
+    margin-top: 20px;
+  }
+  .socialLogo {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .social-icon {
+    margin: 8px;
+  }
+}
+.motofoot-img {
+  height: 100px;
+  width: 100%;
+  border-radius: 10px;
+}
+@media (min-width: 992px){
+    .motofoot-img{
+        height: 200px;
+    }
+    
+}
+.tagllst {
+  color: white;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.tagllst li {
+  margin: 0;
+  text-align: center;
+}
+.tagPara {
+  color: white;
+  text-align: center;
+  font-size: 17px;
+}
+@media (min-width: 992px) {
+  .tagPara {
+    width: 100%;
+    max-width: 860px;
+  }
+}
+.social-icon {
+  color: rgb(240, 236, 236);
+  font-size: 40px;
+  margin: 8px;
+}
+.socialLogo {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+  text-align: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}

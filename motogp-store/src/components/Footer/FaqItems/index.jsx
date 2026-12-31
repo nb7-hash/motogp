@@ -1,4 +1,4 @@
-import "./index.css";
+import "./FaqItems.css";
 const FaqItems = (props) => {
   const { items, activeId, isTrue } = props;
   const { id, title, links} = items;
@@ -19,13 +19,19 @@ const FaqItems = (props) => {
   return (
     <>
       <div className="foot-opt">
-        <h4 className="lsts-title">{title}</h4>
+        <h4 className="lsts-title"><i className="fa-solid fa-slash fa-rotate-90 slash" ></i>{title}</h4>
         <button onClick={clickIt} className="dropdown-btn">{!isTrue?(<i className="fa-solid fa-angle-down"></i>):(<i className="fa-solid fa-chevron-up" ></i>)}</button>
       </div>
-      <hr />
+      <hr className="faq-divider" />
       {
         isTrue?(lsts()):""
       }
+      
+        <div className="lap-approach">
+                    <h5 className="lsts-title"><i className="fa-solid fa-slash fa-rotate-90 slash" ></i>{title}</h5>
+
+         {lsts()}
+        </div>
     </>
   );
 };

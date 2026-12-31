@@ -1,4 +1,4 @@
-import "./index.css"
+import "./FootHead.css"
 
 const FootHead=()=>{
     return (
@@ -9,7 +9,7 @@ const FootHead=()=>{
         <li>EXPLORE</li>
         <li>SHOP</li>
      </ul>
-  <p className="tagPara">Your ultimate destination for<br></br> MotoGP riders,gear and more</p>
+  <p className="tagPara">Your ultimate destination for MotoGP riders, gear and more</p>
  <ul className="socialLogo">
     <li><i className="fa-brands fa-youtube social-icon"></i></li>
     <li><i className="fa-brands fa-linkedin social-icon" ></i></li>
@@ -17,7 +17,6 @@ const FootHead=()=>{
     <li><i className="fa-brands fa-instagram social-icon"></i></li>
  <li><i className="fa-brands fa-facebook  social-icon"></i></li>
  </ul>
-
 </div>
 )
 }

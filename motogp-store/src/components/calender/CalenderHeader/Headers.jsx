@@ -1,4 +1,4 @@
-import "./index.css";
+import "./CalenderHeader.css";
 
 const Headers = () => {
   return (

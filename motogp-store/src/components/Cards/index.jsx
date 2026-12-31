@@ -1,6 +1,6 @@
 import ridersList from "./riderlst"
 
-import "./index.css";
+import "./Cards.css";
 
 
 

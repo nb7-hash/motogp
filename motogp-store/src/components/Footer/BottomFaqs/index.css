@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=BBH+Bogle&family=Black+Ops+One&family=Sekuya&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=BBH+Bogle&family=Black+Ops+One&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Sekuya&display=swap');
+
+
+.Bootcontainer{
+    display: flex;
+    justify-content: flex-start;
+        font-family: "Quantico", sans-serif;
+
+}
+.p1{
+        font-family: "Quantico", sans-serif;
+
+
+}

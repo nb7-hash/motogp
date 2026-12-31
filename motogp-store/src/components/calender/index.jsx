@@ -1,7 +1,7 @@
 import Headers from "./CalenderHeader/Headers";
 import CalButton from "./calender-btn";
 import CardHeader from "./Card-header";
-import "./index.css";
+import "./Calender.css";
 import Calcoursole from "./Upcoming Races";
 import { useState } from "react";
 

@@ -1,6 +1,6 @@
 import { Component } from "react";
 import products from "./cartLst";
-import "./cart.css";
+import "./Cart.css";
 
 class Cart extends Component {
 

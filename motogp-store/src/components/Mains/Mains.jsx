@@ -6,7 +6,7 @@ import Cart from "../Cart";
 import Gallery from "../GalleryCard";
 import Calender from "../calender/index";
 import Footer from "../Footer"
-import "./App.css";
+import "./Mains.css";
 
 const Mains = () => {
   const [searchInput, setSearchInput] = useState("");
@@ -21,7 +21,7 @@ const Mains = () => {
 
   return (
     <>
-      {/* <Navbar onsearch={onsearch} />
+      <Navbar onsearch={onsearch} />
       <Hero />
       <section id="Cards">
         <Cards searchname={searchInput} />
@@ -34,7 +34,7 @@ const Mains = () => {
       </section>
       <section id="Calender">
         <Calender />
-      </section> */}
+      </section>
       <Footer/>
     </>
   );

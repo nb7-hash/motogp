@@ -1,5 +1,5 @@
 import Track from "../Track"
-import "./index.css"
+import "./Cardhead.css"
 
 const Cardhead=()=>{
 return (

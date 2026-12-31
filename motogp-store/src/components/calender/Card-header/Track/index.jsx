@@ -1,4 +1,4 @@
-import "./index.css"
+import "./Track.css"
 
 const Track = () => {
   return (
